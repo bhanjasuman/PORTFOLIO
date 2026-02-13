@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume - Suman Bhanja</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Sora:wght@400;500;600;700&family=JetBrains+Mono&display=swap"
+        rel="stylesheet">
+    <style>
+        .resume-container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            padding-top: 120px;
+        }
+
+        .resume-card {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 24px;
+            overflow: hidden;
+            backdrop-filter: blur(10px);
+        }
+
+        .resume-header {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+            padding: 40px;
+            background: linear-gradient(135deg, rgba(99, 102, 241, 0.1), rgba(168, 85, 247, 0.1));
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .resume-photo {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid transparent;
+            background: linear-gradient(#0a0a0a, #0a0a0a) padding-box,
+                linear-gradient(135deg, #6366f1, #a855f7, #ec4899) border-box;
+            box-shadow: 0 0 30px rgba(139, 92, 246, 0.3);
+        }
+
+        .resume-intro h1 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            background: linear-gradient(135deg, #fff, #a5b4fc);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 8px;
+        }
+
+        .resume-intro .tagline {
+            font-size: 1.1rem;
+            color: var(--accent-2);
+            font-weight: 500;
+            margin-bottom: 12px;
+        }
+
+        .resume-intro .location {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+        }
+
+        .resume-body {
+            padding: 40px;
+        }
+
+        .resume-section {
+            margin-bottom: 35px;
+        }
+
+        .resume-section:last-child {
+            margin-bottom: 0;
+        }
+
+        .resume-section-title {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            padding: 8px 16px;
+            margin-bottom: 20px;
+            background: linear-gradient(135deg, rgba(139, 92, 246, 0.15), rgba(168, 85, 247, 0.05));
+            border: 1px solid rgba(168, 85, 247, 0.3);
+            border-radius: 20px;
+            color: var(--text-white);
+        }
+
+        .resume-section-title::before {
+            content: '';
+            width: 8px;
+            height: 8px;
+            background: var(--gradient-primary);
+            border-radius: 50%;
+            animation: pulse 2s ease-in-out infinite;
+        }
+
+        .resume-item {
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.02);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            border-radius: 12px;
+            margin-bottom: 15px;
+            transition: all 0.3s ease;
+        }
+
+        .resume-item:hover {
+            background: rgba(255, 255, 255, 0.05);
+            border-color: rgba(168, 85, 247, 0.3);
+            transform: translateX(5px);
+        }
+
+        .resume-item-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 8px;
+        }
+
+        .resume-item-title {
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: var(--text-white);
+        }
+
+        .resume-item-subtitle {
+            font-size: 0.95rem;
+            color: var(--accent-2);
+            font-weight: 500;
+        }
+
+        .resume-item-date {
+            font-size: 0.85rem;
+            color: var(--text-tertiary);
+            background: rgba(255, 255, 255, 0.05);
+            padding: 4px 12px;
+            border-radius: 20px;
+        }
+
+        .resume-item-desc {
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+            gap: 12px;
+        }
+
+        .skill-tag {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            padding: 12px 16px;
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 10px;
+            font-size: 0.9rem;
+            font-weight: 500;
+            color: var(--text-white);
+            transition: all 0.3s;
+        }
+
+        .skill-tag:hover {
+            background: rgba(139, 92, 246, 0.15);
+            border-color: rgba(168, 85, 247, 0.4);
+            transform: translateY(-2px);
+        }
+
+        .contact-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 12px 20px;
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 30px;
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+            transition: all 0.3s;
+            text-decoration: none;
+        }
+
+        .contact-item:hover {
+            background: rgba(139, 92, 246, 0.15);
+            border-color: rgba(168, 85, 247, 0.4);
+            color: var(--text-white);
+        }
+
+        .download-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 14px 28px;
+            background: var(--gradient-primary);
+            border: none;
+            border-radius: 30px;
+            color: white;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+            text-decoration: none;
+            margin-top: 30px;
+        }
+
+        .download-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 30px rgba(139, 92, 246, 0.4);
+        }
+
+        @media (max-width: 600px) {
+            .resume-header {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .resume-intro h1 {
+                font-size: 1.8rem;
+            }
+
+            .resume-intro .location {
+                justify-content: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Particles Background -->
+    <div id="particles-js"></div>
+    <div class="grid-bg"></div>
+    <div class="glow glow-1"></div>
+    <div class="glow glow-2"></div>
+    <div class="noise"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <a href="index.html" class="nav-brand">
+            <img src="logo.png" alt="Logo" class="nav-logo">
+            <span class="nav-brand-text">Suman<span class="nav-brand-dot">.dev</span></span>
+        </a>
+        <ul class="nav-menu">
+            <li><a href="about.html" class="nav-link">About</a></li>
+            <li><a href="work.html" class="nav-link">Work</a></li>
+            <li><a href="resume.html" class="nav-link active">Resume</a></li>
+            <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+        <a href="contact.html" class="nav-cta">Let's Talk</a>
+    </nav>
+
+    <!-- Resume Content -->
+    <div class="resume-container">
+        <div class="resume-card">
+            <!-- Header with Photo -->
+            <div class="resume-header">
+                <img src="suman-photo.jpg" alt="Suman Bhanja" class="resume-photo">
+                <div class="resume-intro">
+                    <h1>Suman Bhanja</h1>
+                    <p class="tagline">Backend Developer • ML Enthusiast • Computer Vision Explorer</p>
+                    <p class="location">
+                        <span>📍</span> IIIT Kalyani, West Bengal, India
+                    </p>
+                </div>
+            </div>
+
+            <!-- Body -->
+            <div class="resume-body">
+                <!-- Education -->
+                <div class="resume-section">
+                    <span class="resume-section-title">Education</span>
+                    <div class="resume-item">
+                        <div class="resume-item-header">
+                            <div>
+                                <div class="resume-item-title">B.Tech in Computer Science</div>
+                                <div class="resume-item-subtitle">Indian Institute of Information Technology, Kalyani
+                                </div>
+                            </div>
+                            <span class="resume-item-date">2023 - Present</span>
+                        </div>
+                        <p class="resume-item-desc">
+                            Focusing on Backend Development, Machine Learning, and Computer Vision. Active participant
+                            in coding competitions and hackathons.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Skills -->
+                <div class="resume-section">
+                    <span class="resume-section-title">Technical Skills</span>
+                    <div class="skills-grid">
+                        <div class="skill-tag">🔵 C</div>
+                        <div class="skill-tag">💜 C++</div>
+                        <div class="skill-tag">🐍 Python</div>
+                        <div class="skill-tag">🟨 JavaScript</div>
+                        <div class="skill-tag">🔷 TypeScript</div>
+                        <div class="skill-tag">🌐 HTML/CSS</div>
+                        <div class="skill-tag">🐘 PostgreSQL</div>
+                        <div class="skill-tag">🍃 MongoDB</div>
+                        <div class="skill-tag">⚡ FastAPI</div>
+                        <div class="skill-tag">⚛️ React</div>
+                        <div class="skill-tag">▲ Next.js</div>
+                        <div class="skill-tag">🧠 TensorFlow</div>
+                        <div class="skill-tag">🐳 Docker</div>
+                        <div class="skill-tag">🔧 Git</div>
+                        <div class="skill-tag">📊 DSA</div>
+                    </div>
+                </div>
+
+                <!-- Interests -->
+                <div class="resume-section">
+                    <span class="resume-section-title">Interests</span>
+                    <div class="resume-item">
+                        <p class="resume-item-desc">
+                            <strong>Machine Learning</strong> — Building intelligent systems that learn and adapt.<br>
+                            <strong>Computer Vision</strong> — Teaching machines to perceive and interpret visual
+                            data.<br>
+                            <strong>Backend Development</strong> — Crafting scalable and efficient server-side systems.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Contact -->
+                <div class="resume-section">
+                    <span class="resume-section-title">Contact</span>
+                    <div class="contact-row">
+                        <a href="https://www.linkedin.com/in/suman-bhanja-0b0398397" target="_blank"
+                            class="contact-item">
+                            💼 LinkedIn
+                        </a>
+                        <a href="mailto:suman@example.com" class="contact-item">
+                            📧 Email
+                        </a>
+                        <a href="https://github.com/suman" target="_blank" class="contact-item">
+                            🐙 GitHub
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Download Button -->
+                <a href="#" class="download-btn" onclick="window.print(); return false;">
+                    📥 Download / Print Resume
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <script src="particles.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
