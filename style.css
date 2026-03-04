@@ -1210,6 +1210,10 @@ section {
         grid-column: span 2;
     }
 
+    .bento-card.row-2 {
+        grid-row: span 1;
+    }
+
     .projects-grid {
         grid-template-columns: 1fr;
     }
@@ -1230,11 +1234,25 @@ section {
 
     .bento-grid {
         grid-template-columns: 1fr;
+        grid-template-rows: auto;
+        gap: 16px;
+    }
+
+    .bento-card {
+        padding: 24px;
+    }
+
+    .bento-card:hover {
+        transform: none;
     }
 
     .bento-card.span-2,
     .bento-card.span-3 {
         grid-column: span 1;
+    }
+
+    .bento-card.row-2 {
+        grid-row: span 1;
     }
 
     .social-row {

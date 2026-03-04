@@ -1,0 +1,1095 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resume | Suman Bhanja — Fullstack Developer & ML Enthusiast</title>
+  <meta name="description"
+    content="Resume of Suman Bhanja — Fullstack Developer passionate about Backend Development, Machine Learning & Computer Vision at IIIT Kalyani.">
+
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&family=Sora:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* ===== Resume Card Container ===== */
+    .resume-container {
+      position: relative;
+      z-index: 1;
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 120px 20px 60px;
+    }
+
+    .resume-card {
+      background: rgba(10, 10, 15, 0.75);
+      border: 1px solid rgba(255, 255, 255, 0.05);
+      border-radius: 24px;
+      overflow: hidden;
+      backdrop-filter: blur(20px);
+      box-shadow: 0 25px 80px rgba(0, 0, 0, 0.6);
+    }
+
+    /* ===== Resume Header ===== */
+    .resume-header {
+      display: flex;
+      align-items: center;
+      gap: 30px;
+      padding: 40px 40px 35px;
+      background: linear-gradient(135deg, rgba(99, 102, 241, 0.08), rgba(168, 85, 247, 0.05), rgba(236, 72, 153, 0.03));
+      border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .resume-header::before {
+      content: '';
+      position: absolute;
+      top: -50%;
+      right: -20%;
+      width: 400px;
+      height: 400px;
+      background: radial-gradient(circle, rgba(139, 92, 246, 0.15) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    .resume-photo {
+      width: 140px;
+      height: 140px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 4px solid transparent;
+      background: linear-gradient(#0a0a0a, #0a0a0a) padding-box,
+        linear-gradient(135deg, #6366f1, #a855f7, #ec4899, #f97316) border-box;
+      box-shadow: 0 0 40px rgba(139, 92, 246, 0.3), 0 0 80px rgba(139, 92, 246, 0.1);
+      flex-shrink: 0;
+      position: relative;
+      z-index: 1;
+    }
+
+    .resume-intro {
+      position: relative;
+      z-index: 1;
+    }
+
+    .resume-intro h1 {
+      font-family: 'Sora', 'Inter', sans-serif;
+      font-size: 2.5rem;
+      font-weight: 700;
+      background: linear-gradient(135deg, #fff, #c4b5fd, #a5b4fc);
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 6px;
+      line-height: 1.15;
+    }
+
+    .resume-intro .tagline {
+      font-size: 1.05rem;
+      color: #a855f7;
+      font-weight: 600;
+      margin-bottom: 12px;
+      letter-spacing: 0.02em;
+    }
+
+    .resume-intro .location {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      color: rgba(255, 255, 255, 0.5);
+      font-size: 0.9rem;
+    }
+
+    .resume-intro .location svg {
+      width: 15px;
+      height: 15px;
+      color: #a855f7;
+    }
+
+    /* ===== Resume Body ===== */
+    .resume-body {
+      padding: 40px;
+    }
+
+    /* ===== Section ===== */
+    .resume-section {
+      margin-bottom: 38px;
+    }
+
+    .resume-section:last-child {
+      margin-bottom: 0;
+    }
+
+    .resume-section-title {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      padding: 8px 18px;
+      margin-bottom: 22px;
+      background: linear-gradient(135deg, rgba(139, 92, 246, 0.15), rgba(168, 85, 247, 0.05));
+      border: 1px solid rgba(168, 85, 247, 0.3);
+      border-radius: 20px;
+      color: #e2e8f0;
+    }
+
+    .resume-section-title::before {
+      content: '';
+      width: 8px;
+      height: 8px;
+      background: linear-gradient(135deg, #6366f1, #a855f7);
+      border-radius: 50%;
+      animation: sectionPulse 2s ease-in-out infinite;
+    }
+
+    @keyframes sectionPulse {
+
+      0%,
+      100% {
+        opacity: 1;
+        transform: scale(1);
+      }
+
+      50% {
+        opacity: 0.5;
+        transform: scale(0.8);
+      }
+    }
+
+    /* ===== About / Bio ===== */
+    .resume-bio {
+      font-size: 0.95rem;
+      line-height: 1.8;
+      color: rgba(255, 255, 255, 0.6);
+      max-width: 700px;
+    }
+
+    .resume-bio strong {
+      color: rgba(255, 255, 255, 0.9);
+    }
+
+    /* ===== Education Card ===== */
+    .resume-item {
+      padding: 20px;
+      background: rgba(255, 255, 255, 0.015);
+      border: 1px solid rgba(255, 255, 255, 0.04);
+      border-radius: 14px;
+      margin-bottom: 14px;
+      transition: all 0.3s ease;
+    }
+
+    .resume-item:hover {
+      background: rgba(255, 255, 255, 0.03);
+      border-color: rgba(168, 85, 247, 0.25);
+      transform: translateX(4px);
+    }
+
+    .resume-item-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin-bottom: 8px;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .resume-item-title {
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: #fff;
+    }
+
+    .resume-item-subtitle {
+      font-size: 0.9rem;
+      color: #a855f7;
+      font-weight: 500;
+    }
+
+    .resume-item-date {
+      font-size: 0.8rem;
+      color: rgba(255, 255, 255, 0.4);
+      background: rgba(255, 255, 255, 0.05);
+      padding: 4px 14px;
+      border-radius: 20px;
+      white-space: nowrap;
+    }
+
+    .resume-item-desc {
+      color: rgba(255, 255, 255, 0.55);
+      font-size: 0.9rem;
+      line-height: 1.6;
+    }
+
+    /* ===== Skills Grid - with icons & colors ===== */
+    .skills-category {
+      margin-bottom: 20px;
+    }
+
+    .skills-category:last-child {
+      margin-bottom: 0;
+    }
+
+    .skills-category-label {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      color: rgba(255, 255, 255, 0.4);
+      margin-bottom: 12px;
+      padding-left: 2px;
+    }
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(110px, 1fr));
+      gap: 10px;
+    }
+
+    .skill-chip {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6px;
+      padding: 14px 10px;
+      border-radius: 12px;
+      border: 1px solid rgba(255, 255, 255, 0.06);
+      transition: all 0.3s ease;
+      cursor: default;
+    }
+
+    .skill-chip:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+    }
+
+    .skill-chip .skill-emoji {
+      font-size: 1.6rem;
+      line-height: 1;
+    }
+
+    .skill-chip .skill-name {
+      font-size: 0.78rem;
+      font-weight: 500;
+      color: #fff;
+      text-align: center;
+    }
+
+    /* Skill color variants */
+    .skill-blue {
+      background: linear-gradient(135deg, rgba(59, 130, 246, 0.15), rgba(59, 130, 246, 0.05));
+      border-color: rgba(59, 130, 246, 0.25);
+    }
+
+    .skill-blue:hover {
+      border-color: rgba(59, 130, 246, 0.5);
+    }
+
+    .skill-purple {
+      background: linear-gradient(135deg, rgba(168, 85, 247, 0.15), rgba(168, 85, 247, 0.05));
+      border-color: rgba(168, 85, 247, 0.25);
+    }
+
+    .skill-purple:hover {
+      border-color: rgba(168, 85, 247, 0.5);
+    }
+
+    .skill-indigo {
+      background: linear-gradient(135deg, rgba(99, 102, 241, 0.15), rgba(99, 102, 241, 0.05));
+      border-color: rgba(99, 102, 241, 0.25);
+    }
+
+    .skill-indigo:hover {
+      border-color: rgba(99, 102, 241, 0.5);
+    }
+
+    .skill-orange {
+      background: linear-gradient(135deg, rgba(249, 115, 22, 0.15), rgba(249, 115, 22, 0.05));
+      border-color: rgba(249, 115, 22, 0.25);
+    }
+
+    .skill-orange:hover {
+      border-color: rgba(249, 115, 22, 0.5);
+    }
+
+    .skill-yellow {
+      background: linear-gradient(135deg, rgba(234, 179, 8, 0.15), rgba(234, 179, 8, 0.05));
+      border-color: rgba(234, 179, 8, 0.25);
+    }
+
+    .skill-yellow:hover {
+      border-color: rgba(234, 179, 8, 0.5);
+    }
+
+    .skill-cyan {
+      background: linear-gradient(135deg, rgba(6, 182, 212, 0.15), rgba(6, 182, 212, 0.05));
+      border-color: rgba(6, 182, 212, 0.25);
+    }
+
+    .skill-cyan:hover {
+      border-color: rgba(6, 182, 212, 0.5);
+    }
+
+    .skill-green {
+      background: linear-gradient(135deg, rgba(34, 197, 94, 0.15), rgba(34, 197, 94, 0.05));
+      border-color: rgba(34, 197, 94, 0.25);
+    }
+
+    .skill-green:hover {
+      border-color: rgba(34, 197, 94, 0.5);
+    }
+
+    .skill-red {
+      background: linear-gradient(135deg, rgba(239, 68, 68, 0.15), rgba(239, 68, 68, 0.05));
+      border-color: rgba(239, 68, 68, 0.25);
+    }
+
+    .skill-red:hover {
+      border-color: rgba(239, 68, 68, 0.5);
+    }
+
+    .skill-pink {
+      background: linear-gradient(135deg, rgba(236, 72, 153, 0.15), rgba(236, 72, 153, 0.05));
+      border-color: rgba(236, 72, 153, 0.25);
+    }
+
+    .skill-pink:hover {
+      border-color: rgba(236, 72, 153, 0.5);
+    }
+
+    .skill-teal {
+      background: linear-gradient(135deg, rgba(20, 184, 166, 0.15), rgba(20, 184, 166, 0.05));
+      border-color: rgba(20, 184, 166, 0.25);
+    }
+
+    .skill-teal:hover {
+      border-color: rgba(20, 184, 166, 0.5);
+    }
+
+    .skill-amber {
+      background: linear-gradient(135deg, rgba(251, 191, 36, 0.15), rgba(251, 191, 36, 0.05));
+      border-color: rgba(251, 191, 36, 0.25);
+    }
+
+    .skill-amber:hover {
+      border-color: rgba(251, 191, 36, 0.5);
+    }
+
+    .skill-gray {
+      background: linear-gradient(135deg, rgba(148, 163, 184, 0.12), rgba(148, 163, 184, 0.04));
+      border-color: rgba(148, 163, 184, 0.2);
+    }
+
+    .skill-gray:hover {
+      border-color: rgba(148, 163, 184, 0.45);
+    }
+
+    /* ===== Interests ===== */
+    .interests-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+
+    @media (min-width: 640px) {
+      .interests-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .interest-card {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      padding: 20px;
+      border-radius: 14px;
+      border: 1px solid rgba(255, 255, 255, 0.04);
+      background: rgba(255, 255, 255, 0.015);
+      transition: all 0.3s ease;
+    }
+
+    .interest-card:hover {
+      border-color: rgba(168, 85, 247, 0.25);
+      background: rgba(255, 255, 255, 0.03);
+      transform: translateY(-3px);
+    }
+
+    .interest-card-header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .interest-card-icon {
+      width: 40px;
+      height: 40px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 10px;
+      font-size: 1.3rem;
+      flex-shrink: 0;
+    }
+
+    .interest-card-icon.ml-icon {
+      background: linear-gradient(135deg, rgba(249, 115, 22, 0.2), rgba(249, 115, 22, 0.05));
+    }
+
+    .interest-card-icon.cv-icon {
+      background: linear-gradient(135deg, rgba(168, 85, 247, 0.2), rgba(168, 85, 247, 0.05));
+    }
+
+    .interest-card-icon.be-icon {
+      background: linear-gradient(135deg, rgba(6, 182, 212, 0.2), rgba(6, 182, 212, 0.05));
+    }
+
+    .interest-card-title {
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: #fff;
+    }
+
+    .interest-card-desc {
+      font-size: 0.82rem;
+      line-height: 1.65;
+      color: rgba(255, 255, 255, 0.5);
+    }
+
+    /* ===== Contact Row ===== */
+    .contact-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .contact-chip {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 12px 20px;
+      background: rgba(255, 255, 255, 0.02);
+      border: 1px solid rgba(255, 255, 255, 0.05);
+      border-radius: 30px;
+      color: rgba(255, 255, 255, 0.6);
+      font-size: 0.88rem;
+      transition: all 0.3s;
+      text-decoration: none;
+    }
+
+    .contact-chip:hover {
+      background: rgba(139, 92, 246, 0.15);
+      border-color: rgba(168, 85, 247, 0.4);
+      color: #fff;
+      transform: translateY(-2px);
+    }
+
+    .contact-chip svg {
+      width: 16px;
+      height: 16px;
+      color: #a855f7;
+    }
+
+    /* ===== Download Button ===== */
+    .download-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 14px 30px;
+      background: linear-gradient(135deg, #6366f1, #a855f7, #ec4899);
+      border: none;
+      border-radius: 30px;
+      color: white;
+      font-size: 0.95rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.3s;
+      text-decoration: none;
+      margin-top: 30px;
+      box-shadow: 0 4px 20px rgba(139, 92, 246, 0.3);
+    }
+
+    .download-btn:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 10px 35px rgba(139, 92, 246, 0.45);
+    }
+
+    /* ===== Responsive ===== */
+    @media (max-width: 640px) {
+      .resume-header {
+        flex-direction: column;
+        text-align: center;
+        padding: 30px 24px;
+      }
+
+      .resume-intro .location {
+        justify-content: center;
+      }
+
+      .resume-intro h1 {
+        font-size: 1.8rem;
+      }
+
+      .resume-body {
+        padding: 28px 20px;
+      }
+
+      .skills-grid {
+        grid-template-columns: repeat(auto-fill, minmax(90px, 1fr));
+      }
+    }
+
+    /* ===== Fade-in animation ===== */
+    .resume-section {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+
+    .resume-section.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* ===== Print Styles ===== */
+    @media print {
+
+      /* Hide decorative & nav elements */
+      .bg-grid,
+      .bg-glow,
+      .glow-1,
+      .glow-2,
+      .glow-3,
+      .noise,
+      .navbar,
+      .download-btn,
+      #particles-js {
+        display: none !important;
+      }
+
+      /* White background for print */
+      body {
+        background: #fff !important;
+        color: #1a1a1a !important;
+        margin: 0;
+        padding: 0;
+      }
+
+      .resume-container {
+        padding: 0 !important;
+        max-width: 100% !important;
+      }
+
+      .resume-card {
+        background: #fff !important;
+        border: none !important;
+        border-radius: 0 !important;
+        box-shadow: none !important;
+        backdrop-filter: none !important;
+      }
+
+      /* Header with photo — visible in print */
+      .resume-header {
+        background: #f8f7ff !important;
+        border-bottom: 3px solid #6366f1 !important;
+        padding: 25px 30px !important;
+        display: flex !important;
+        align-items: center !important;
+        gap: 25px !important;
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+
+      .resume-header::before {
+        display: none !important;
+      }
+
+      .resume-photo {
+        display: block !important;
+        visibility: visible !important;
+        width: 110px !important;
+        height: 110px !important;
+        border-radius: 50% !important;
+        border: 3px solid #6366f1 !important;
+        background: none !important;
+        box-shadow: none !important;
+        object-fit: cover !important;
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+
+      .resume-intro h1 {
+        font-size: 1.8rem !important;
+        background: none !important;
+        -webkit-background-clip: unset !important;
+        background-clip: unset !important;
+        -webkit-text-fill-color: #1a1a1a !important;
+        color: #1a1a1a !important;
+      }
+
+      .resume-intro .tagline {
+        color: #6366f1 !important;
+        font-size: 0.95rem !important;
+      }
+
+      .resume-intro .location {
+        color: #555 !important;
+      }
+
+      .resume-intro .location svg {
+        color: #6366f1 !important;
+      }
+
+      /* Body sections */
+      .resume-body {
+        padding: 20px 30px !important;
+      }
+
+      /* Make sections visible (override fade-in animation) */
+      .resume-section {
+        opacity: 1 !important;
+        transform: none !important;
+      }
+
+      .resume-section-title {
+        background: none !important;
+        border: none !important;
+        border-bottom: 2px solid #6366f1 !important;
+        border-radius: 0 !important;
+        padding: 4px 0 !important;
+        color: #6366f1 !important;
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+
+      .resume-section-title::before {
+        background: #6366f1 !important;
+        animation: none !important;
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+
+      .resume-bio {
+        color: #333 !important;
+      }
+
+      .resume-bio strong {
+        color: #1a1a1a !important;
+      }
+
+      .resume-item {
+        background: none !important;
+        border: 1px solid #e0e0e0 !important;
+        padding: 14px !important;
+      }
+
+      .resume-item:hover {
+        transform: none !important;
+      }
+
+      .resume-item-title {
+        color: #1a1a1a !important;
+      }
+
+      .resume-item-subtitle {
+        color: #6366f1 !important;
+      }
+
+      .resume-item-date {
+        color: #555 !important;
+        background: #f0f0f0 !important;
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+
+      .resume-item-desc {
+        color: #333 !important;
+      }
+
+      /* Skills */
+      .skills-category-label {
+        color: #555 !important;
+      }
+
+      .skill-chip {
+        background: #f5f5ff !important;
+        border: 1px solid #d0d0e0 !important;
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+
+      .skill-chip:hover {
+        transform: none !important;
+      }
+
+      .skill-chip .skill-name {
+        color: #1a1a1a !important;
+      }
+
+      /* Interests */
+      .interest-card {
+        background: #f9f9ff !important;
+        border: 1px solid #e0e0e0 !important;
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+
+      .interest-card:hover {
+        transform: none !important;
+      }
+
+      .interest-card-title {
+        color: #1a1a1a !important;
+      }
+
+      .interest-card-desc {
+        color: #333 !important;
+      }
+
+      .interest-card-icon {
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+
+      /* Contact */
+      .contact-chip {
+        background: #f0f0ff !important;
+        border: 1px solid #d0d0e0 !important;
+        color: #333 !important;
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+
+      .contact-chip svg {
+        color: #6366f1 !important;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="bg-grid"></div>
+  <div class="bg-glow glow-1"></div>
+  <div class="bg-glow glow-2"></div>
+  <div class="bg-glow glow-3"></div>
+  <div class="noise"></div>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <a href="index.html" class="nav-brand">
+      <img src="logo.png" alt="Logo" class="nav-logo">
+      <span class="nav-brand-text">Suman<span class="nav-brand-dot">.dev</span></span>
+    </a>
+    <ul class="nav-menu">
+      <li><a href="about.html" class="nav-link">About</a></li>
+      <li><a href="work.html" class="nav-link">Work</a></li>
+      <li><a href="resume2.html" class="nav-link active">Resume</a></li>
+      <li><a href="contact.html" class="nav-link">Contact</a></li>
+    </ul>
+    <a href="contact.html" class="nav-cta">Let's Talk</a>
+  </nav>
+
+  <!-- Resume Content -->
+  <div class="resume-container">
+    <div class="resume-card">
+
+      <!-- ===== HEADER with Photo ===== -->
+      <div class="resume-header">
+        <img src="suman-photo.jpg" alt="Suman Bhanja" class="resume-photo">
+        <div class="resume-intro">
+          <h1>Suman Bhanja</h1>
+          <p class="tagline">Fullstack Developer • ML Enthusiast • Computer Vision Explorer</p>
+          <p class="location">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path
+                d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" />
+              <circle cx="12" cy="10" r="3" />
+            </svg>
+            IIIT Kalyani, West Bengal, India
+          </p>
+        </div>
+      </div>
+
+      <!-- ===== BODY ===== -->
+      <div class="resume-body">
+
+        <!-- About -->
+        <div class="resume-section">
+          <span class="resume-section-title">About Me</span>
+          <p class="resume-bio">
+            As a <strong>fullstack developer</strong>, I build across the entire stack — but my deepest passion lies in
+            <strong>backend development</strong>: designing scalable APIs, robust architectures, and performant systems.
+            I also explore the frontiers of <strong>Machine Learning</strong> and <strong>Computer Vision</strong>.
+            Currently pursuing <strong>B.Tech in Computer Science</strong> at the
+            <strong>Indian Institute of Information Technology, Kalyani</strong>.
+          </p>
+        </div>
+
+        <!-- Education -->
+        <div class="resume-section">
+          <span class="resume-section-title">Education</span>
+          <div class="resume-item">
+            <div class="resume-item-header">
+              <div>
+                <div class="resume-item-title">🎓 B.Tech in Computer Science & Engineering</div>
+                <div class="resume-item-subtitle">Indian Institute of Information Technology, Kalyani</div>
+              </div>
+              <span class="resume-item-date">2025 — Present</span>
+            </div>
+            <p class="resume-item-desc">
+              Focusing on Fullstack Development with a passion for Backend, Machine Learning, and Computer Vision.
+              Active participant in coding competitions and hackathons.
+            </p>
+          </div>
+        </div>
+
+        <!-- Technical Skills -->
+        <div class="resume-section">
+          <span class="resume-section-title">Technical Skills</span>
+
+          <!-- Languages -->
+          <div class="skills-category">
+            <span class="skills-category-label">Languages</span>
+            <div class="skills-grid">
+              <div class="skill-chip skill-blue">
+                <span class="skill-emoji">🔵</span>
+                <span class="skill-name">C</span>
+              </div>
+              <div class="skill-chip skill-purple">
+                <span class="skill-emoji">💜</span>
+                <span class="skill-name">C++</span>
+              </div>
+              <div class="skill-chip skill-indigo">
+                <span class="skill-emoji">🐍</span>
+                <span class="skill-name">Python</span>
+              </div>
+              <div class="skill-chip skill-cyan">
+                <span class="skill-emoji">🔷</span>
+                <span class="skill-name">TypeScript</span>
+              </div>
+              <div class="skill-chip skill-yellow">
+                <span class="skill-emoji">🟨</span>
+                <span class="skill-name">JavaScript</span>
+              </div>
+              <div class="skill-chip skill-orange">
+                <span class="skill-emoji">🌐</span>
+                <span class="skill-name">HTML / CSS</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Databases -->
+          <div class="skills-category">
+            <span class="skills-category-label">Databases</span>
+            <div class="skills-grid">
+              <div class="skill-chip skill-blue">
+                <span class="skill-emoji">🐘</span>
+                <span class="skill-name">PostgreSQL</span>
+              </div>
+              <div class="skill-chip skill-green">
+                <span class="skill-emoji">🍃</span>
+                <span class="skill-name">MongoDB</span>
+              </div>
+              <div class="skill-chip skill-red">
+                <span class="skill-emoji">🔴</span>
+                <span class="skill-name">Redis</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Frameworks & Libraries -->
+          <div class="skills-category">
+            <span class="skills-category-label">Frameworks & Libraries</span>
+            <div class="skills-grid">
+              <div class="skill-chip skill-orange">
+                <span class="skill-emoji">🧠</span>
+                <span class="skill-name">TensorFlow</span>
+              </div>
+              <div class="skill-chip skill-purple">
+                <span class="skill-emoji">👁️</span>
+                <span class="skill-name">OpenCV</span>
+              </div>
+              <div class="skill-chip skill-indigo">
+                <span class="skill-emoji">🔢</span>
+                <span class="skill-name">NumPy</span>
+              </div>
+              <div class="skill-chip skill-teal">
+                <span class="skill-emoji">🌶️</span>
+                <span class="skill-name">Flask</span>
+              </div>
+              <div class="skill-chip skill-green">
+                <span class="skill-emoji">🟢</span>
+                <span class="skill-name">Node.js</span>
+              </div>
+              <div class="skill-chip skill-cyan">
+                <span class="skill-emoji">⚡</span>
+                <span class="skill-name">FastAPI</span>
+              </div>
+              <div class="skill-chip skill-cyan">
+                <span class="skill-emoji">⚛️</span>
+                <span class="skill-name">React</span>
+              </div>
+              <div class="skill-chip skill-gray">
+                <span class="skill-emoji">▲</span>
+                <span class="skill-name">Next.js</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tools -->
+          <div class="skills-category">
+            <span class="skills-category-label">Tools & Platforms</span>
+            <div class="skills-grid">
+              <div class="skill-chip skill-pink">
+                <span class="skill-emoji">🔧</span>
+                <span class="skill-name">Git</span>
+              </div>
+              <div class="skill-chip skill-blue">
+                <span class="skill-emoji">🐳</span>
+                <span class="skill-name">Docker</span>
+              </div>
+              <div class="skill-chip skill-amber">
+                <span class="skill-emoji">🐧</span>
+                <span class="skill-name">Linux</span>
+              </div>
+              <div class="skill-chip skill-indigo">
+                <span class="skill-emoji">💻</span>
+                <span class="skill-name">VS Code</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Core Concepts -->
+          <div class="skills-category">
+            <span class="skills-category-label">Core Concepts</span>
+            <div class="skills-grid">
+              <div class="skill-chip skill-amber">
+                <span class="skill-emoji">📊</span>
+                <span class="skill-name">DSA</span>
+              </div>
+              <div class="skill-chip skill-purple">
+                <span class="skill-emoji">🧩</span>
+                <span class="skill-name">OOPs</span>
+              </div>
+              <div class="skill-chip skill-green">
+                <span class="skill-emoji">🔗</span>
+                <span class="skill-name">DBMS</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interests -->
+        <div class="resume-section">
+          <span class="resume-section-title">Interests</span>
+          <div class="interests-grid">
+            <div class="interest-card">
+              <div class="interest-card-header">
+                <div class="interest-card-icon ml-icon">🧠</div>
+                <h3 class="interest-card-title">Machine Learning</h3>
+              </div>
+              <p class="interest-card-desc">Exploring neural networks, deep learning architectures, and building
+                intelligent systems that learn from data.</p>
+            </div>
+            <div class="interest-card">
+              <div class="interest-card-header">
+                <div class="interest-card-icon cv-icon">👁️</div>
+                <h3 class="interest-card-title">Computer Vision</h3>
+              </div>
+              <p class="interest-card-desc">Working with image recognition, object detection, and visual processing to
+                teach machines to see.</p>
+            </div>
+            <div class="interest-card">
+              <div class="interest-card-header">
+                <div class="interest-card-icon be-icon">⚙️</div>
+                <h3 class="interest-card-title">Fullstack Dev</h3>
+              </div>
+              <p class="interest-card-desc">Designing scalable APIs, microservices, and database architectures that
+                power modern apps.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact -->
+        <div class="resume-section">
+          <span class="resume-section-title">Contact</span>
+          <div class="contact-row">
+            <a href="https://www.linkedin.com/in/suman-bhanja-0b0398397" target="_blank" class="contact-chip">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                <rect width="4" height="12" x="2" y="9" />
+                <circle cx="4" cy="4" r="2" />
+              </svg>
+              LinkedIn
+            </a>
+            <a href="mailto:sumanbhanja2024@gmail.com" class="contact-chip">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect width="20" height="16" x="2" y="4" rx="2" />
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+              </svg>
+              Email
+            </a>
+            <a href="https://github.com/suman-bhanja" target="_blank" class="contact-chip">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path
+                  d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65S8.93 17.38 9 18v4" />
+                <path d="M9 18c-4.51 2-5-2-7-2" />
+              </svg>
+              GitHub
+            </a>
+            <a href="https://x.com/sumanbhanja2006" target="_blank" class="contact-chip">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path
+                  d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z" />
+              </svg>
+              Twitter / X
+            </a>
+          </div>
+        </div>
+
+        <!-- Download / Print -->
+        <a href="#" class="download-btn" onclick="window.print(); return false;">
+          📥 Download / Print Resume
+        </a>
+
+      </div>
+    </div>
+  </div>
+
+  <script src="particles.js"></script>
+  <script src="script.js"></script>
+  <script>
+    // Fade-in sections on scroll
+    (function () {
+      var sections = document.querySelectorAll('.resume-section');
+      var observer = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.1 });
+
+      sections.forEach(function (section) {
+        observer.observe(section);
+      });
+    })();
+  </script>
+
+</body>
+
+</html>

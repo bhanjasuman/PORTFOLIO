@@ -246,6 +246,157 @@
                 justify-content: center;
             }
         }
+
+        /* Print Styles */
+        @media print {
+
+            /* Hide decorative and nav elements */
+            #particles-js,
+            .grid-bg,
+            .glow,
+            .glow-1,
+            .glow-2,
+            .noise,
+            .navbar,
+            .download-btn {
+                display: none !important;
+            }
+
+            /* Reset backgrounds for print */
+            body {
+                background: #fff !important;
+                color: #1a1a1a !important;
+                margin: 0;
+                padding: 0;
+            }
+
+            .resume-container {
+                padding: 0 !important;
+                padding-top: 0 !important;
+                max-width: 100% !important;
+            }
+
+            .resume-card {
+                background: #fff !important;
+                border: none !important;
+                border-radius: 0 !important;
+                box-shadow: none !important;
+                backdrop-filter: none !important;
+            }
+
+            /* Header with photo */
+            .resume-header {
+                background: #f8f7ff !important;
+                border-bottom: 2px solid #6366f1 !important;
+                padding: 30px !important;
+                display: flex !important;
+                align-items: center !important;
+                gap: 25px !important;
+                -webkit-print-color-adjust: exact !important;
+                print-color-adjust: exact !important;
+            }
+
+            .resume-photo {
+                display: block !important;
+                width: 120px !important;
+                height: 120px !important;
+                border-radius: 50% !important;
+                border: 3px solid #6366f1 !important;
+                background: none !important;
+                box-shadow: none !important;
+                object-fit: cover !important;
+                -webkit-print-color-adjust: exact !important;
+                print-color-adjust: exact !important;
+            }
+
+            .resume-intro h1 {
+                font-size: 2rem !important;
+                background: none !important;
+                -webkit-background-clip: unset !important;
+                background-clip: unset !important;
+                -webkit-text-fill-color: #1a1a1a !important;
+                color: #1a1a1a !important;
+            }
+
+            .resume-intro .tagline {
+                color: #6366f1 !important;
+                font-size: 1rem !important;
+            }
+
+            .resume-intro .location {
+                color: #555 !important;
+            }
+
+            /* Body sections */
+            .resume-body {
+                padding: 25px 30px !important;
+            }
+
+            .resume-section-title {
+                background: none !important;
+                border: none !important;
+                border-bottom: 2px solid #6366f1 !important;
+                border-radius: 0 !important;
+                padding: 4px 0 !important;
+                color: #6366f1 !important;
+                font-size: 0.8rem !important;
+                -webkit-print-color-adjust: exact !important;
+                print-color-adjust: exact !important;
+            }
+
+            .resume-section-title::before {
+                background: #6366f1 !important;
+                -webkit-print-color-adjust: exact !important;
+                print-color-adjust: exact !important;
+            }
+
+            .resume-item {
+                background: none !important;
+                border: 1px solid #e0e0e0 !important;
+                padding: 15px !important;
+            }
+
+            .resume-item:hover {
+                transform: none !important;
+            }
+
+            .resume-item-title {
+                color: #1a1a1a !important;
+            }
+
+            .resume-item-subtitle {
+                color: #6366f1 !important;
+            }
+
+            .resume-item-date {
+                color: #555 !important;
+                background: #f0f0f0 !important;
+                -webkit-print-color-adjust: exact !important;
+                print-color-adjust: exact !important;
+            }
+
+            .resume-item-desc {
+                color: #333 !important;
+            }
+
+            /* Skills */
+            .skill-tag {
+                background: #f0f0ff !important;
+                border: 1px solid #d0d0e0 !important;
+                color: #1a1a1a !important;
+                -webkit-print-color-adjust: exact !important;
+                print-color-adjust: exact !important;
+            }
+
+            /* Contact items */
+            .contact-item {
+                background: #f0f0ff !important;
+                border: 1px solid #d0d0e0 !important;
+                color: #333 !important;
+                -webkit-print-color-adjust: exact !important;
+                print-color-adjust: exact !important;
+            }
+        }
     </style>
 </head>
 
@@ -280,7 +431,7 @@
                 <img src="suman-photo.jpg" alt="Suman Bhanja" class="resume-photo">
                 <div class="resume-intro">
                     <h1>Suman Bhanja</h1>
-                    <p class="tagline">Backend Developer • ML Enthusiast • Computer Vision Explorer</p>
+                    <p class="tagline">Fullstack Developer • ML Enthusiast • Computer Vision Explorer</p>
                     <p class="location">
                         <span>📍</span> IIIT Kalyani, West Bengal, India
                     </p>
@@ -302,7 +453,8 @@
                             <span class="resume-item-date">2023 - Present</span>
                         </div>
                         <p class="resume-item-desc">
-                            Focusing on Backend Development, Machine Learning, and Computer Vision. Active participant
+                            Focusing on Fullstack Development with a passion for Backend, Machine Learning, and Computer
+                            Vision. Active participant
                             in coding competitions and hackathons.
                         </p>
                     </div>
@@ -338,7 +490,8 @@
                             <strong>Machine Learning</strong> — Building intelligent systems that learn and adapt.<br>
                             <strong>Computer Vision</strong> — Teaching machines to perceive and interpret visual
                             data.<br>
-                            <strong>Backend Development</strong> — Crafting scalable and efficient server-side systems.
+                            <strong>Fullstack Development</strong> — Building end-to-end solutions, with a deep passion
+                            for backend systems.
                         </p>
                     </div>
                 </div>

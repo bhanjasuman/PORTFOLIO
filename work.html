@@ -31,7 +31,7 @@
         <ul class="nav-menu">
             <li><a href="about.html" class="nav-link">About</a></li>
             <li><a href="work.html" class="nav-link active">Work</a></li>
-            <li><a href="resume.html" class="nav-link">Resume</a></li>
+            <li><a href="resume2.html" class="nav-link">Resume</a></li>
             <li><a href="contact.html" class="nav-link">Contact</a></li>
         </ul>
         <a href="contact.html" class="nav-cta">Let's Talk</a>
@@ -48,148 +48,109 @@
     <!-- Projects Grid -->
     <section class="work-content">
         <div class="projects-grid">
-            <!-- Project 1 -->
-            <div class="project-card">
+            <!-- Project 1: Tetris Game -->
+            <a href="https://tetrisgame-psi.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-card"
+                style="text-decoration: none; color: inherit; cursor: pointer;">
                 <div class="project-image">
-                    <div class="project-placeholder"></div>
+                    <div class="project-placeholder"
+                        style="background: linear-gradient(135deg, #0f0f23, #1a1a3e); display: flex; align-items: center; justify-content: center; position: relative; overflow: hidden;">
+                        <img src="tetris_logo.png" alt="Tetris Game"
+                            style="width: 70%; height: 70%; object-fit: contain; border-radius: 12px; filter: drop-shadow(0 0 20px rgba(0, 255, 255, 0.3));">
+                    </div>
+                </div>
+                <div class="project-content">
+                    <div class="project-meta">
+                        <span>Game / Interactive</span>
+                        <span>2026</span>
+                    </div>
+                    <h3 class="project-title">Tetris Game 🎮</h3>
+                    <p class="project-desc">
+                        A fully playable Tetris game with smooth animations, score tracking,
+                        level progression, and modern neon-glow aesthetics. Built from scratch.
+                    </p>
+                    <div class="tech-tags">
+                        <span class="tech-tag">React</span>
+                        <span class="tech-tag">TypeScript</span>
+                        <span class="tech-tag">HTML5 Canvas</span>
+                    </div>
+                    <span
+                        style="display: inline-block; margin-top: 12px; padding: 6px 16px; background: linear-gradient(135deg, #00e5ff, #7c4dff); color: #fff; border-radius: 20px; font-size: 0.8rem; font-weight: 600; letter-spacing: 0.5px;">🔗
+                        Play Live</span>
+                </div>
+            </a>
+
+            <!-- Project 2: Computer Vision -->
+            <div class="project-card no-link" style="position: relative;">
+                <div class="project-image">
+                    <div class="project-placeholder"
+                        style="background: linear-gradient(135deg, #1e3a5f, #2d1b69); display: flex; align-items: center; justify-content: center;">
+                        <svg width="80" height="80" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg"
+                            style="filter: drop-shadow(0 0 15px rgba(139, 92, 246, 0.4));">
+                            <circle cx="40" cy="40" r="28" stroke="url(#cvGrad)" stroke-width="3" fill="none" />
+                            <circle cx="40" cy="40" r="12" fill="url(#cvGrad)" opacity="0.8" />
+                            <circle cx="40" cy="40" r="5" fill="#fff" />
+                            <path d="M12 28 L12 16 L24 16" stroke="#a78bfa" stroke-width="2.5" stroke-linecap="round" />
+                            <path d="M68 28 L68 16 L56 16" stroke="#a78bfa" stroke-width="2.5" stroke-linecap="round" />
+                            <path d="M12 52 L12 64 L24 64" stroke="#a78bfa" stroke-width="2.5" stroke-linecap="round" />
+                            <path d="M68 52 L68 64 L56 64" stroke="#a78bfa" stroke-width="2.5" stroke-linecap="round" />
+                            <defs>
+                                <linearGradient id="cvGrad" x1="0" y1="0" x2="80" y2="80">
+                                    <stop offset="0%" stop-color="#a78bfa" />
+                                    <stop offset="100%" stop-color="#06b6d4" />
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
                 </div>
                 <div class="project-content">
                     <div class="project-meta">
                         <span>AI / Computer Vision</span>
-                        <span>2024</span>
+                        <span>2026</span>
                     </div>
-                    <h3 class="project-title">Neural Vision AI</h3>
+                    <h3 class="project-title">Computer Vision Project 👁️</h3>
                     <p class="project-desc">
-                        Real-time object detection dashboard using TensorFlow.js.
-                        Features dark mode, data export, and custom model training.
+                        An advanced computer vision project exploring real-time image recognition,
+                        object detection, and visual analysis using deep learning models.
                     </p>
                     <div class="tech-tags">
                         <span class="tech-tag">Python</span>
-                        <span class="tech-tag">TensorFlow</span>
-                        <span class="tech-tag">React</span>
+                        <span class="tech-tag">OpenCV</span>
+                        <span class="tech-tag">Deep Learning</span>
                     </div>
-                </div>
-            </div>
-
-            <!-- Project 2 -->
-            <div class="project-card">
-                <div class="project-image">
-                    <div class="project-placeholder" style="background: linear-gradient(135deg, #06b6d4, #8b5cf6);">
-                    </div>
-                </div>
-                <div class="project-content">
-                    <div class="project-meta">
-                        <span>Algorithms / Education</span>
-                        <span>2023</span>
-                    </div>
-                    <h3 class="project-title">Algo Visualizer</h3>
-                    <p class="project-desc">
-                        Interactive pathfinding visualizer (Dijkstra, A*).
-                        Designed to help students understand complex algorithms visually.
-                    </p>
-                    <div class="tech-tags">
-                        <span class="tech-tag">JavaScript</span>
-                        <span class="tech-tag">Canvas API</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Project 3 -->
-            <div class="project-card">
-                <div class="project-image">
-                    <div class="project-placeholder" style="background: linear-gradient(135deg, #ec4899, #f97316);">
-                    </div>
-                </div>
-                <div class="project-content">
-                    <div class="project-meta">
-                        <span>FinTech / Real-time</span>
-                        <span>2023</span>
-                    </div>
-                    <h3 class="project-title">CryptoNexus</h3>
-                    <p class="project-desc">
-                        Real-time cryptocurrency tracker with WebSocket API for live price
-                        updates and historical charting.
-                    </p>
-                    <div class="tech-tags">
-                        <span class="tech-tag">Node.js</span>
-                        <span class="tech-tag">WebSockets</span>
-                        <span class="tech-tag">Chart.js</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Project 4 -->
-            <div class="project-card">
-                <div class="project-image">
-                    <div class="project-placeholder" style="background: linear-gradient(135deg, #10b981, #06b6d4);">
-                    </div>
-                </div>
-                <div class="project-content">
-                    <div class="project-meta">
-                        <span>SaaS / Productivity</span>
-                        <span>2024</span>
-                    </div>
-                    <h3 class="project-title">TaskFlow Pro</h3>
-                    <p class="project-desc">
-                        A modern project management tool with Kanban boards,
-                        team collaboration, and AI-powered task prioritization.
-                    </p>
-                    <div class="tech-tags">
-                        <span class="tech-tag">Next.js</span>
-                        <span class="tech-tag">Prisma</span>
-                        <span class="tech-tag">PostgreSQL</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Project 5 -->
-            <div class="project-card">
-                <div class="project-image">
-                    <div class="project-placeholder" style="background: linear-gradient(135deg, #f59e0b, #ef4444);">
-                    </div>
-                </div>
-                <div class="project-content">
-                    <div class="project-meta">
-                        <span>E-commerce / Fullstack</span>
-                        <span>2023</span>
-                    </div>
-                    <h3 class="project-title">ShopWave</h3>
-                    <p class="project-desc">
-                        Full-featured e-commerce platform with cart, checkout,
-                        payment integration, and admin dashboard.
-                    </p>
-                    <div class="tech-tags">
-                        <span class="tech-tag">React</span>
-                        <span class="tech-tag">Node.js</span>
-                        <span class="tech-tag">Stripe</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Project 6 -->
-            <div class="project-card">
-                <div class="project-image">
-                    <div class="project-placeholder" style="background: linear-gradient(135deg, #8b5cf6, #ec4899);">
-                    </div>
-                </div>
-                <div class="project-content">
-                    <div class="project-meta">
-                        <span>Social / Real-time</span>
-                        <span>2024</span>
-                    </div>
-                    <h3 class="project-title">ChatSphere</h3>
-                    <p class="project-desc">
-                        Real-time chat application with rooms, direct messages,
-                        file sharing, and end-to-end encryption.
-                    </p>
-                    <div class="tech-tags">
-                        <span class="tech-tag">Socket.io</span>
-                        <span class="tech-tag">React</span>
-                        <span class="tech-tag">MongoDB</span>
-                    </div>
+                    <span
+                        style="display: inline-block; margin-top: 12px; padding: 6px 16px; background: linear-gradient(135deg, #f59e0b, #ef4444); color: #fff; border-radius: 20px; font-size: 0.8rem; font-weight: 600; letter-spacing: 0.5px; animation: pulse-badge 2s ease-in-out infinite;">🚧
+                        Work in Progress</span>
                 </div>
             </div>
         </div>
+
+        <style>
+            @keyframes pulse-badge {
+
+                0%,
+                100% {
+                    opacity: 1;
+                    transform: scale(1);
+                }
+
+                50% {
+                    opacity: 0.85;
+                    transform: scale(1.03);
+                }
+            }
+
+            .project-card.no-link .project-image::after {
+                display: none !important;
+            }
+
+            .project-card.no-link {
+                cursor: default;
+            }
+
+            .project-card.no-link:hover {
+                transform: none;
+            }
+        </style>
     </section>
 
     <!-- Page Footer -->
